@@ -35,7 +35,7 @@
 
 ## Important Links:
 * UML Diagram
-* JavaDoc Documentations
+* [JavaDoc Documentations](https://ibnesina.github.io/cardiacrecorder.github.io/com/example/cardiacrecorder/package-summary.html)
 * Mockup
 <hr>
 
