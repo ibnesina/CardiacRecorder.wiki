@@ -34,7 +34,7 @@
 <hr>
 
 ## Important Links:
-* UML Diagram
+* [UML Diagram](https://github.com/ibnesina/CardiacRecorder/blob/master/UML%20Diagram.jpeg)
 * [JavaDoc Documentations](https://ibnesina.github.io/cardiacrecorder.github.io/com/example/cardiacrecorder/package-summary.html)
 * [UI Mockup](https://github.com/ibnesina/CardiacRecorder/wiki/UI-Mockup)
 * [Travis CI](https://app.travis-ci.com/github/ibnesina/CardiacRecorder/builds/264297327)
@@ -42,12 +42,12 @@
 <hr>
 
 ## Final Project Video:
-link
+[App Recording](https://drive.google.com/file/d/1YFDkKM0r7KGyuyu7tr3C3VwEbeOM-BCy/view?usp=sharing)
 <hr>
 
 ## Testing Videos (UI, UNIT & Continuous Integration Testing)
 * UI Test
-* UNIT Test
+* [UNIT Test](https://drive.google.com/file/d/1IyuHfCmjAgepYvQG0XD5K1_nCGQhRHtD/view?usp=sharing)
 
 
 ## Contributions
