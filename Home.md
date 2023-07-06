@@ -37,6 +37,8 @@
 * UML Diagram
 * [JavaDoc Documentations](https://ibnesina.github.io/cardiacrecorder.github.io/com/example/cardiacrecorder/package-summary.html)
 * [UI Mockup](https://github.com/ibnesina/CardiacRecorder/wiki/UI-Mockup)
+* [Travis CI](https://app.travis-ci.com/github/ibnesina/CardiacRecorder/builds/264297327)
+* [GitHub Actions(Android CI)](https://github.com/ibnesina/CardiacRecorder/actions)
 <hr>
 
 ## Final Project Video:
@@ -44,10 +46,8 @@ link
 <hr>
 
 ## Testing Videos (UI, UNIT & Continuous Integration Testing)
-UI Test
-UNIT Test
-Travis CI
-Android CI
+* UI Test
+* UNIT Test
 
 
 ## Contributions
@@ -62,7 +62,7 @@ Android CI
  </tr>
  <tr>
   <td>On Git:<br>Readme.md</td>
-  <td>On Git:<br>Wiki<br>Git Action (Android CI)</td>
+  <td>On Git:<br>Wiki<br>GitHub Actions(Android CI)</td>
  </tr>
  <tr>
   <td>Others:<br>UML Diagram<br>UI Mockup</td>
