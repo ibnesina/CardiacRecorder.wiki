@@ -35,8 +35,8 @@
 
 ## Important Links:
 * [UML Diagram](https://github.com/ibnesina/CardiacRecorder/blob/master/UML%20Diagram.jpeg)
-* [JavaDoc Documentations](https://ibnesina.github.io/cardiacrecorder.github.io/com/example/cardiacrecorder/package-summary.html)
 * [UI Mockup](https://github.com/ibnesina/CardiacRecorder/wiki/UI-Mockup)
+* [JavaDoc Documentations](https://ibnesina.github.io/cardiacrecorder.github.io/com/example/cardiacrecorder/package-summary.html)
 * [Travis CI](https://app.travis-ci.com/github/ibnesina/CardiacRecorder/builds/264297327)
 * [GitHub Actions(Android CI)](https://github.com/ibnesina/CardiacRecorder/actions)
 <hr>
