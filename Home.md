@@ -42,7 +42,7 @@
 <hr>
 
 ## Final Project Video:
-[App Recording](https://drive.google.com/file/d/1YFDkKM0r7KGyuyu7tr3C3VwEbeOM-BCy/view?usp=sharing)
+* [App Recording](https://drive.google.com/file/d/1YFDkKM0r7KGyuyu7tr3C3VwEbeOM-BCy/view?usp=sharing)
 <hr>
 
 ## Testing Videos (UI, UNIT & Continuous Integration Testing)
