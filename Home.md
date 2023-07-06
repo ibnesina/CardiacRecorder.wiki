@@ -3,11 +3,11 @@
 'CardiacRecorder' has a very intuitive UI, lots of features and a convenient experience to offer to its users.
 ***
 
-## Contributors:
+## Contributors
 <table>
  <tr>
-  <td><img src = "https://github.com/ibnesina/CardiacRecorder/blob/master/shafia.jpeg" height = "350px" width="400px"/></td>
-  <td><img src = "https://github.com/ibnesina/CardiacRecorder/blob/master/sina.jpeg" height = "350px" width="400px"/></td>
+  <td><img src = "https://github.com/ibnesina/CardiacRecorder/blob/master/shafia.jpeg" height = "350px" width="350px"/></td>
+  <td><img src = "https://github.com/ibnesina/CardiacRecorder/blob/master/sina.jpeg" height = "350px" width="350px"/></td>
  </tr>
  <tr>
   <td>Mst. Shafiatun Nur Shimu</td>
@@ -18,10 +18,34 @@
   <td>Roll: 1907002</td>
  </tr>
  <tr>
-  <td>Github Profile: [Shafia](https://github.com/shafiatunnurshimu23)</td>
-  <td>Github Profile: [Sina](https://github.com/ibnesina)</td>
+  <td>Github Profile: <a href="https://github.com/shafiatunnurshimu23">Shafia</a></td>
+  <td>Github Profile: <a href="https://github.com/ibnesina">Sina</a></td>
  </tr>
-
-
-
 </table>
+<hr>
+
+## App Contains
+* Date (in dd-mm-yyyy format)
+* Time (in hh:mm format)
+* Systolic pressure (in mm Hg)
+* Diastolic pressure (in mm Hg)
+* Heart rate (in beats per minute)
+* Comment
+<hr>
+
+## Important Links:
+* UML Diagram
+* JavaDoc Documentations
+* Mockup
+<hr>
+
+## Final Project Video:
+link
+<hr>
+
+## Testing Videos (UI, UNIT & Continuous Integration Testing)
+UI Test
+UNIT Test
+Travis CI
+Android CI
+
