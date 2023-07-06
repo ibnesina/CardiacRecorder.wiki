@@ -49,3 +49,24 @@ UNIT Test
 Travis CI
 Android CI
 
+
+## Contributions
+<table>
+ <tr>
+  <td>Mst. Shafiatun Nur Shimu</td>
+  <td>Md. Ibne Sina</td>
+ </tr>
+ <tr>
+  <td>On App:<br>Splash Screen Activity<br>Login Activity<br>Forgot Password Activity<br>Add Record Activity<br>Record Details Activity<br>UI Test</td>
+  <td>On App:<br>Sign Up Activity<br>All Records Activity<br>Nav Bar<br>Edit Record Activity<br>Delete Record Activity<br>Unit Test</td>
+ </tr>
+ <tr>
+  <td>On Git:<br>Readme.md</td>
+  <td>On Git:<br>Wiki<br>Git Action (Android CI)</td>
+ </tr>
+ <tr>
+  <td>Others:<br>UML Diagram<br>UI Mockup</td>
+  <td>Others:<br>Travic CI<br>JavaDoc Documentations</td>
+ </tr>
+
+</table>
